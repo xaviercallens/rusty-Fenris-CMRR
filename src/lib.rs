@@ -25,6 +25,7 @@
 
 pub mod engine;
 pub mod ffi;
+pub mod invariants;
 pub mod model;
 pub mod potential;
 pub mod vtk;

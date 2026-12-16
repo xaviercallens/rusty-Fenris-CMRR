@@ -23,12 +23,14 @@
 //! * The CVODE linear solver is dense LU. Cost is `O(N_free^2)` memory and `O(N_free^3)` per Jacobian, so
 //!   `Params::max_free_nodes` caps the problem size.
 
+pub mod diagnostics;
 pub mod engine;
 pub mod ffi;
 pub mod model;
 pub mod potential;
 pub mod vtk;
 
+pub use diagnostics::{analyze_mesh_quality, MeshQualityReport};
 pub use engine::{optimize, CmrrError, NodeStatus, Outcome, Params, Report};
 pub use model::Model;
 pub use potential::Yukawa;
